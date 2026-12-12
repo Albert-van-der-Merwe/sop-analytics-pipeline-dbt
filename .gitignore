@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# dbt & DuckDB
+*.duckdb
+*.duckdb.wal
+target/
+dbt_packages/
+logs/
