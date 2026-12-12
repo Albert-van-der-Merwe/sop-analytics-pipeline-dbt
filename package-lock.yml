@@ -1,0 +1,6 @@
+packages:
+  - git: https://github.com/dbt-labs/dbt-agent-skills.git
+    name: dbt_agent_skills
+    revision: b8facde20b7a92c40ce3e6b86b71c4b92aa44040
+    subdirectory: skills/dbt
+sha1_hash: 48d535296b7ffaa3abe5eb44ba28f2a806a12934

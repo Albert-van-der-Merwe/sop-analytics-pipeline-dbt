@@ -1,0 +1,4 @@
+﻿packages:
+  - git: "https://github.com/dbt-labs/dbt-agent-skills.git"
+    subdirectory: "skills/dbt"
+    revision: main

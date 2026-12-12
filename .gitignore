@@ -212,3 +212,6 @@ __marimo__/
 target/
 dbt_packages/
 logs/
+
+# Agent skills synced via dbt deps
+.agents/skills/
